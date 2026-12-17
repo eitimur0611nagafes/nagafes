@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>永山フェスティバル（試験サイト）</title>
+  <meta name="description" content="永山フェスティバルは、永山駅周辺の活性化と地域住民、市民団体等の交流促進を目的とした地域のお祭りです。">
+  <link rel="icon" href="images/eidon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+  <main>
+    <!-- 画像：img がパソコン用、source がスマホ用（画面幅640px以下で切り替え） -->
+    <section class="hero">
+      <!-- 画像を6秒ごとにディゾルブ（ふわっと重ねて）で切り替えます。
+           class="pc" はパソコン用、class="sp" はスマホ用（画面幅640px以下）。枚数は増減できます -->
+      <div class="slide pc"><img src="images/home_photo1.jpg" alt=""></div>
+      <div class="slide pc"><img src="images/home_photo2.jpg" alt="" loading="lazy"></div>
+      <div class="slide pc"><img src="images/home_photo3.jpg" alt="" loading="lazy"></div>
+      <div class="slide pc"><img src="images/home_photo4.jpg" alt="" loading="lazy"></div>
+      <div class="slide pc"><img src="images/home_photo5.jpg" alt="" loading="lazy"></div>
+      <div class="slide sp"><img src="images/sumaho_home_photo1.jpg" alt="" loading="lazy"></div>
+      <div class="slide sp"><img src="images/sumaho_home_photo2.jpg" alt="" loading="lazy"></div>
+      <div class="slide sp"><img src="images/sumaho_home_photo3.jpg" alt="" loading="lazy"></div>
+      <div class="slide sp"><img src="images/sumaho_home_photo4.jpg" alt="" loading="lazy"></div>
+      <div class="slide sp"><img src="images/sumaho_home_photo5.jpg" alt="" loading="lazy"></div>
+      <div class="hero-text">
+        <p class="hero-notice">2026年の永山フェスティバルは終了しています。<br>来年は2027年9月25日(土)、26日(日)開催予定です。</p>
+      </div>
+    </section>
+
+    <!-- フェスティバルの説明（画像とボタンの間） -->
+    <p class="container home-lead">永山フェスティバルは、永山駅周辺の活性化と地域住民、市民団体等の交流促進を目的に、<br class="pc-only">市民や駅前商業施設、行政が一体となって行われる事業です。</p>
+
+    <!-- ホームの目次：押すと下の各コーナーへ移動します -->
+    <nav class="container home-index" aria-label="ホームの内容">
+      <a href="timetable.html">タイムテーブル</a>
+      <a href="performers.html">出演者紹介</a>
+      <a href="#stage">ステージ紹介</a>
+      <a href="#exhibitors">出展者紹介</a>
+      <a href="#food">模擬店紹介</a>
+      <a href="access.html">アクセス</a>
+    </nav>
+
+    <!-- ステージ紹介（メニューの「ステージ紹介」でここに移動します） -->
+    <section id="stage" class="container home-sec">
+      <h2 class="home-sec-title">ステージ紹介</h2>
+      <!-- stage-link：写真の上に重ねたリンク。位置は画像の左上からの％（left/top）と大きさ（width/height） -->
+      <figure class="figure figure-narrow">
+        <figcaption class="cap-top">各ステージを押すと、そのステージの出演者紹介に移動します。</figcaption>
+        <div class="imgmap">
+          <a href="images/stage.jpg" target="_blank" rel="noopener"><img src="images/stage.jpg" alt="4つのステージ紹介" loading="lazy"></a>
+          <a class="stage-link" href="performers.html#greenard" style="left:3.9%;top:13.75%;width:44.6%;height:40%" title="グリナード広場ステージの出演者紹介へ" aria-label="グリナード広場ステージの出演者紹介へ"></a>
+          <a class="stage-link" href="performers.html#welcome" style="left:51.3%;top:13.75%;width:44.9%;height:40%" title="うぇるかむ広場ステージの出演者紹介へ" aria-label="うぇるかむ広場ステージの出演者紹介へ"></a>
+          <a class="stage-link" href="performers.html#prego" style="left:3.9%;top:55.8%;width:44.6%;height:41.25%" title="プレゴ前ステージの出演者紹介へ" aria-label="プレゴ前ステージの出演者紹介へ"></a>
+          <a class="stage-link" href="performers.html#belbu" style="left:51.3%;top:55.8%;width:44.9%;height:41.25%" title="ベルブホールの出演者紹介へ" aria-label="ベルブホールの出演者紹介へ"></a>
+        </div>
+      </figure>
+      <!-- ステージ所在マップ（ステージ紹介の画像のすぐ下） -->
+      <figure id="map" class="figure stage-map">
+        <a href="images/stage_map.jpg" target="_blank" rel="noopener"><img src="images/stage_map.jpg" alt="ステージ所在マップ" loading="lazy"></a>
+      </figure>
+    </section>
+
+    <!-- 出展者紹介（メニューの「出展者紹介」でここに移動します） -->
+    <section id="exhibitors" class="container home-sec">
+      <h2 class="home-sec-title">出展者紹介</h2>
+      <figure class="figure figure-narrow">
+        <figcaption class="cap-top">画像をクリックすると大きく表示されます。</figcaption>
+        <a href="images/tenji.jpg" target="_blank" rel="noopener"><img src="images/tenji.jpg" alt="出展者紹介" loading="lazy"></a>
+      </figure>
+    </section>
+
+    <!-- 模擬店紹介（メニューの「模擬店紹介」でここに移動します） -->
+    <section id="food" class="container home-sec">
+      <h2 class="home-sec-title">模擬店紹介</h2>
+      <figure class="figure">
+        <figcaption class="cap-top">画像をクリックすると大きく表示されます。</figcaption>
+        <a href="images/tent.jpg" target="_blank" rel="noopener"><img src="images/tent.jpg" alt="模擬店紹介" loading="lazy"></a>
+      </figure>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
